@@ -2,7 +2,7 @@
 - 🎓 I'm a student pursuing Bachelors of Computer Application (BCA)
 - 💻 Interested in web and application development, with a foundation in programming and web technologies.
 - 🌱 Currently learning Android development using Kotlin.
-- 👀 I enjoy building clean, functional websites and love figuring out how to make things work behind the scenes.
+- 👀 I enjoy understanding how applications work behind the scenes and building clean, functional applications.
 - 📫 How to reach me- misha.gohel.in@gmail.com
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact:"I'm a fan of click-clack of mechnical keyboard and appreciate a good typing sound!"
